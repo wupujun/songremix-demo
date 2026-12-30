@@ -9,6 +9,6 @@
 
 录音只供试听，请不要用来模仿或克隆里面的声音。
 
-文章：[引言（中文）](docs/intro.zh.md) | [Introduction (English)](docs/intro.en.md)
+文章：[中文](docs/intro.zh.md) | [English](docs/intro.en.md)，每种 7 篇
 
 代码：[FreeChat 版](https://github.com/wupujun/songremix-by-freechat)、[SDD 版](https://github.com/wupujun/songremix-by-sdd)

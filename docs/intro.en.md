@@ -1,4 +1,4 @@
-[中文](intro.zh.md)
+[中文](intro.zh.md) | **Introduction** | [v0](v0.en.md) | [v1](v1.en.md) | [v2](v2.en.md) | [v3](v3.en.md) | [v3.1](v3.1.en.md) | [Summary](summary.en.md)
 
 # Introduction: Getting AI to Sing
 
@@ -65,11 +65,12 @@ Third-party open-source software:
 
 | Article | Requirement | What to look for |
 | --- | --- | --- |
-| v0 | Which tools are available | The request could be read three ways; the AI picked one |
-| v1 | Re-sing a song in the voice from a recording | Does writing lessons into the process help |
-| v2 | Sound like the real person, low notes included, with no dropped words | Fixing one problem brought in another |
-| v3 | Sing new lyrics in the original voice | Machine scores and ears disagreed |
-| v3.1 | Fix what failed in v3 | Why the phrase breaks kept coming out wrong |
+| [v0](v0.en.md) | Which tools are available | The request could be read three ways; the AI picked one |
+| [v1](v1.en.md) | Re-sing a song in the voice from a recording | Does writing lessons into the process help |
+| [v2](v2.en.md) | Sound like the real person, low notes included, with no dropped words | Fixing one problem brought in another |
+| [v3](v3.en.md) | Sing new lyrics in the original voice | Machine scores and ears disagreed |
+| [v3.1](v3.1.en.md) | Fix what failed in v3 | Why the phrase breaks kept coming out wrong |
+| [Summary](summary.en.md) | All four versions together | Why SDD beat FreeChat, and why the first version still beat SDD |
 
 ## Limits
 
